@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/header.css">
+    <link rel="stylesheet" href="assets/css/about.css">
+    <link rel="stylesheet" href="assets/css/experience.css">
+    <link rel="stylesheet" href="assets/css/project.css">
+    <link rel="stylesheet" href="assets/css/media.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,200;0,300;0,400;0,600;0,700;0,800;1,200;1,300&display=swap">
+    <meta name="description" content="Portfólio de Sávio Sérgio, desenvolvedor backend Java júnior: APIs REST com Spring Boot, JPA, PostgreSQL e Flyway.">
+    <title>Sávio Sérgio | Desenvolvedor Backend Java Júnior</title>
+</head>
+
+<body onresize="mudouTamanho()">
+    <header class="menu">
+        <div class="menu-content">
+            <h1 class=".logo"><a href="#home">SÁVIO SÉRGIO</a></h1>
+            <i  id="menu-icon" class="fa-solid fa-bars" onclick="clickMenu()"></i>
+            <nav id="lista-menu">
+                <ul>
+                    <li><a href="#sobre">Sobre mim</a></li>
+                    <li><a href="#experience">Experiências</a></li>
+                    <li><a href="#project">Projetos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section id="home" class="fundo-textura section-size about">
+            <div class="section-content intro-content">
+                <div class="info-box">
+                    <div class="intro-text">
+                        <p>Olá, eu sou</p>
+                        <h2>Sávio Sérgio</h2>
+                        <p id="prof">Desenvolvedor Backend Java júnior</p>
+                    </div>
+                    <div class="btn-group">
+                        <a class="btn" href="https://drive.google.com/drive/folders/1Jp7KigvDVAkFVRZ4kCnJIwEuy9gH0JA8?usp=sharing" target="_blank" rel="noopener noreferrer">Baixar currículo</a>
+                        <a class="btn" href="mailto:saviosrg@gmail.com">Fale comigo</a>
+                    </div>
+                    <div class="social">
+                        <a class="link" href="https://github.com/SavioSrg" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a class="link" href="https://www.linkedin.com/in/savio-sergio/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="intro-img">
+                    <picture>
+                        <source srcset="assets/img/foto-perfil-520.png" media="(min-width: 1000px)">
+                        <source srcset="assets/img/foto-perfil-380.png" media="(min-width: 700px)">
+                        <img src="assets/img/foto-perfil-320.png" alt="Foto de Sávio Sérgio">
+                    </picture>
+                </div>
+            </div>
+        </section>
+        <section id="sobre" class="fundo-liso section-size">
+            <div class="section-content">
+                <h2>Sobre mim</h2>
+                <p>Sou estudante de Sistemas de Informação na PUC Minas, em fase de conclusão, e estou me preparando para atuar como desenvolvedor backend Java júnior. Estudo e pratico Java com orientação a objetos, coleções e tratamento de exceções, e construo APIs REST com Spring Boot, JPA, PostgreSQL e Flyway.</p>
+                <br>
+                <p>Vim da área administrativa e do ensino de informática, o que me deu o hábito de explicar processos com clareza e de trabalhar com pessoas de áreas diferentes. No estágio na Vale, desenvolvi soluções de dados e automação com Power Apps e Power BI.</p>
+                <br>
+                <p>Busco minha primeira oportunidade como desenvolvedor Java júnior, para aplicar na prática o que construí nos meus projetos e continuar evoluindo em equipe.</p>
+            </div>
+        </section>
+        <section id="experience" class="fundo-textura section-size experience">
+            <div class="section-content">
+                <h2 class="section-title">Experiência</h2>
+                <div class="experience-info">
+                    <div class="grid">
+                        <article class="grid-card">
+                            <i class="fa-solid fa-chart-line"></i>
+                            <p>Vale</p>
+                            <h3>Estágio em tecnologia</h3>
+                            <p>Desenvolvimento de soluções internas de dados e automação:</p>
+                            <ul>
+                                <li>Construção de aplicativos e automações com Power Apps;</li>
+                                <li>Modelagem de dados e criação de relatórios no Power BI;</li>
+                                <li>Levantamento de necessidades com as áreas usuárias e validação das soluções em campo.</li>
+                            </ul>
+                        </article>
+                        <article class="grid-card">
+                            <i class="fa-solid fa-file-code"></i>
+                            <p>Estudos e projetos pessoais</p>
+                            <h3>Prática em Java e backend</h3>
+                            <p>
+                                Série contínua de exercícios em Java (orientação a objetos, coleções, exceções, streams e expressões regulares) e projetos próprios para consolidar o que estudo.
+                            </p>
+                            <ul>
+                                <li>API REST de catálogo de produtos com Spring Boot, JPA, PostgreSQL, Flyway e Docker Compose;</li>
+                                <li>Aplicações de console em Java para praticar POO e Collections;</li>
+                                <li>Formação complementar em Java e backend pela Alura (Oracle Next Education) e pela Ada (Santander Tech+).</li>
+                            </ul>
+                        </article>
+                        <article class="grid-card">
+                            <i class="fa-solid fa-paste"></i>
+                            <p>Colégio Franciscano Imaculada Conceição</p>
+                            <h3>Auxiliar administrativo</h3>
+                            <p>Atuei em várias áreas da escola, o que me deu organização, atenção a prazos e trato com o público:</p>
+                            <ul>
+                                <li>Tesouraria e marketing, como assistente;</li>
+                                <li>RH, na elaboração e no processamento de relatórios de ponto;</li>
+                                <li>Reprografia, no fluxo de documentos e materiais impressos;</li>
+                                <li>Aplicação de provas.</li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="project" class="fundo-liso section-size projects">
+            <div class="section-content">
+                <h2 class="section-title">Projetos</h2>
+
+                <div id="projetos-filtros" class="projects-filters" aria-label="Filtrar por tecnologia" hidden></div>
+                <p id="projetos-status" class="projects-status" role="status" hidden></p>
+                <div id="projetos-container" class="projects-grid"></div>
+            </div>
+        </section>
+    </main>
+    <dialog id="projeto-modal" class="project-modal" aria-labelledby="projeto-modal-titulo">
+        <button type="button" class="modal-fechar" aria-label="Fechar detalhes do projeto">
+            <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+        <div id="projeto-modal-conteudo" class="modal-conteudo"></div>
+    </dialog>
+    <footer>
+        <p>Desenvolvido por <a rel="nofollow noopener noreferrer" target="_blank" href="https://github.com/SavioSrg">Sávio Sérgio</a></p>
+    </footer>
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/projetos.js"></script>
+</body>
+
+</html>

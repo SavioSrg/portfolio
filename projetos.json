@@ -1,15 +1,76 @@
 {
-    "projetos": [
-      {
-        "titulo": "Cadatro de produto",
-        "descricao": "Um sistema simples de cadastro e listagem de produtos, desenvolvido com HTML, CSS e JavaScript, utilizando o localStorage do navegador para persistência de dados. <a rel='nofollow' target='blank' href='https://github.com/SavioSrg/cadastroProduto/blob/main/README.md'>Saiba mais</a>",
-        "imagem_desktop": "",
-        "imagem_tablet": "",
-        "imagem_mobile": "",
-        "imagem_fallback": "assets/img/lista_produtos.png",
-        "botao1": { "texto": "Ver Código", "link": "https://github.com/SavioSrg/cadastroProduto" },
-        "botao2": { "texto": "Visualizar Página", "link": "https://saviosrg.github.io/cadastroProduto/" }
+  "projetos": [
+    {
+      "id": "catalogo-api",
+      "titulo": "Catálogo de Produtos API",
+      "resumo": "API de catálogo de produtos em Java e Spring Boot com banco PostgreSQL versionado por migrations. Em desenvolvimento.",
+      "descricao": [
+        "Projeto de portfólio para a transição ao desenvolvimento backend com Java. A base de dados já está modelada com migrations versionadas (Flyway) e consultas SQL documentadas, e o ambiente do PostgreSQL sobe com Docker Compose.",
+        "A camada de API (endpoints REST com paginação, validação e testes) está em implementação."
+      ],
+      "funcionalidades": [
+        "Modelo relacional com categorias, produtos, movimentações de estoque e fornecedores (relação N:N)",
+        "Três migrations versionadas com Flyway (V1 a V3)",
+        "Regras de integridade no banco: SKU único, preço maior ou igual a zero, tipo de movimentação ENTRADA ou SAIDA, quantidade maior que zero e chaves estrangeiras com ON DELETE RESTRICT",
+        "14 consultas SQL documentadas: joins, agregações, CTE, paginação com LIMIT/OFFSET e ranking dos produtos com mais saídas",
+        "PostgreSQL 16 em Docker Compose, com dados de exemplo (seed)",
+        "Em andamento: endpoints REST, paginação, validação e testes"
+      ],
+      "tecnologias": ["Java 21", "Spring Boot", "Spring Data JPA", "Flyway", "PostgreSQL", "Bean Validation", "Docker Compose", "Maven"],
+      "imagens": [],
+      "links": {
+        "codigo": "https://github.com/SavioSrg/catalogo-api",
+        "demo": null,
+        "readme": "https://github.com/SavioSrg/catalogo-api/blob/main/README.md"
       }
-    ]
-  }
-  
+    },
+    {
+      "id": "library-management-system",
+      "titulo": "Library Management System",
+      "resumo": "Simulação de empréstimos de biblioteca em Java, feita para praticar orientação a objetos e tratamento de exceções.",
+      "descricao": [
+        "Exercício de POO que modela livros, autores, usuários e funcionários e aplica as regras de empréstimo em uma camada de serviço.",
+        "O código é organizado em pacotes de modelo, serviço, repositório, exceções e infraestrutura. O acesso a banco é simulado (BancoFake)."
+      ],
+      "funcionalidades": [
+        "Empréstimo e devolução de livros por usuário",
+        "Limite de 3 livros emprestados por usuário",
+        "Um livro só pode estar com um usuário por vez, e só quem está com ele pode devolvê-lo",
+        "Validação de título (precisa conter ao menos uma vogal, inclusive acentuada)",
+        "Cinco exceções de negócio próprias",
+        "Conexão simulada com banco usando try/finally para fechar o recurso"
+      ],
+      "tecnologias": ["Java", "POO", "Exceções", "Collections"],
+      "imagens": [],
+      "links": {
+        "codigo": "https://github.com/SavioSrg/library-management-system-java",
+        "demo": null,
+        "readme": null
+      }
+    },
+    {
+      "id": "cupom-fiscal-java",
+      "titulo": "Cupom Fiscal",
+      "resumo": "Aplicação de console em Java que simula o caixa de um supermercado, com carrinho, desconto por forma de pagamento e impressão do cupom.",
+      "descricao": [
+        "Projeto de estudo de orientação a objetos e Collections. O fluxo completo do caixa é simulado: catálogo de produtos, carrinho, identificação do cliente e do operador, e emissão do cupom.",
+        "O cupom é um recibo de compra formatado em 50 colunas. A aplicação não calcula tributos."
+      ],
+      "funcionalidades": [
+        "Catálogo de produtos com preços",
+        "Carrinho com adição e remoção de itens e controle de quantidade",
+        "Registro do cliente e do operador no pedido",
+        "Desconto conforme a forma de pagamento: PIX 10%, dinheiro 5% e cartão sem desconto",
+        "Cupom com data e hora, itens, quantidades, subtotal, desconto e total",
+        "Geração de códigos únicos para os pedidos"
+      ],
+      "tecnologias": ["Java", "Maven", "POO", "Collections (HashMap e HashSet)", "Enums", "Herança"],
+      "imagens": [],
+      "links": {
+        "codigo": "https://github.com/SavioSrg/cupom-fiscal-java",
+        "demo": null,
+        "readme": "https://github.com/SavioSrg/catalogo-api/blob/feat/spring-api/README.md"
+      }
+    }
+  ]
+}
